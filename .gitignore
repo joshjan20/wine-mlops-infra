@@ -1,0 +1,42 @@
+# ------------------------------------------------------------------
+# Terraform files
+# ------------------------------------------------------------------
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*.tfvars
+*.tfvars.json
+.terraform/
+.terraform.lock.hcl
+
+# Local environment or credentials
+.env
+aws_credentials
+*.pem
+*.key
+
+# IDE / editor junk
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS and temp files
+*.log
+*.tmp
+*.bak
+*.zip
+__pycache__/
+*.pyc
+
+# Backend configuration (if you store remote backend details locally)
+backend.hcl
+
+# Ignore plan outputs
+terraform.plan
+plan.out
