@@ -1,5 +1,5 @@
 resource "aws_s3_bucket" "mlflow_artifacts" {
-  bucket = "mlops-demo-artifacts-bucket-12346" # must be globally unique
+  bucket = "mlops-demo-artifacts-bucket-12347" # must be globally unique
 
   tags = {
     Name        = "mlflow-artifacts"
